@@ -3,8 +3,18 @@ import { useAuth } from "./auth/AuthContext.jsx";
 import Layout from "./components/Layout.jsx";
 import Login from "./pages/Login.jsx";
 import { Loading } from "./components/Common.jsx";
-import { AdminHome, CouponList, CouponCreate, CouponDetail, CustomerList, CustomerCreate, CustomerDetail, AdminRedemptionList, AdminRedemptionDetail } from "./pages/AdminPages.jsx";
-import { CustomerRedeem, CustomerHistory, CustomerRedemptionDetail } from "./pages/CustomerPages.jsx";
+import { AdminHome } from "./pages/AdminHome.jsx";
+import { CouponList } from "./pages/CouponList.jsx";
+import { CouponCreate } from "./pages/CouponCreate.jsx";
+import { CouponDetail } from "./pages/CouponDetail.jsx";
+import { CustomerList } from "./pages/CustomerList.jsx";
+import { CustomerCreate } from "./pages/CustomerCreate.jsx";
+import { CustomerDetail } from "./pages/CustomerDetail.jsx";
+import { AdminRedemptionList } from "./pages/AdminRedemptionList.jsx";
+import { AdminRedemptionDetail } from "./pages/AdminRedemptionDetail.jsx";
+import { CustomerRedeem } from "./pages/CustomerRedeem.jsx";
+import { CustomerHistory } from "./pages/CustomerHistory.jsx";
+import { CustomerRedemptionDetail } from "./pages/CustomerRedemptionDetail.jsx";
 
 function Protected({ role }) {
   const { user, loading } = useAuth();

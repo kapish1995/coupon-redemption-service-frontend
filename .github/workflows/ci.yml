@@ -25,3 +25,6 @@ jobs:
         run: npm run build
         env:
           VITE_API_BASE_URL: http://localhost:5000/api
+
+      - name: Frontend tests
+        run: npm test
